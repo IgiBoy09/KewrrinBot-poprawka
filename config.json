@@ -1,0 +1,41 @@
+{
+  "transcriptChannel": "1422257945181163591",
+  "categories": {
+    "support": {
+      "name": "Pomoc",
+      "emoji": "🛠️",
+      "description": "Masz problem? Napisz do supportu.",
+      "categoryId": "1425906147482669177",
+      "supportRole": "1422217617543921704",
+      "embed": {
+        "title": "``🎫 System Ticketów × Kewrrin CORD``",
+        "description": "> Witaj!\n> Opisz swój problem, i zaczekaj na pomoc administratora.\n> **Pamiętaj**, zachowaj cierpliwość i nie pinguj administracji!",
+        "color": "#d62222"
+      }
+    },
+    "orders": {
+      "name": "Zamówienie",
+      "emoji": "💸",
+      "description": "Złóż zamówienie na edita, lub naucz się takowe robić.",
+      "categoryId": "1425906180689104966",
+      "supportRole": "1422217617543921704",
+      "embed": {
+        "title": "``🎫 System Ticketów × Kewrrin CORD``",
+        "description": "> Witaj!\n> Napisz na co składasz zamówienie i zaczekaj na wykonawcę zlecenia.\n> **Pamiętaj**, zachowaj cierpliwość i nie pinguj administracji!",
+        "color": "#d62222"
+      }
+    },
+    "other": {
+      "name": "Informacje",
+      "emoji": "❓",
+      "description": "Dowiedz się więcej informacji o tym serwerze.",
+      "categoryId": "1425906198158381067",
+      "supportRole": "1422217617543921704",
+      "embed": {
+        "title": "``🎫 System Ticketów × Kewrrin CORD``",
+        "description": "> Witaj.\n> Napisz czego chciał*byś się dowiedzieć, i zaczekaj na odpowiedź administratora.\n> **Pamiętaj**, zachowaj cierpliwość i nie pinguj administracji!",
+        "color": "#d62222"
+      }
+    }
+  }
+}
